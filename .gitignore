@@ -1,0 +1,17 @@
+# Course materials (belong to the instructor)
+final_project.pdf
+Application*.ipynb
+
+# Earlier drafts
+01_EDA*.ipynb
+*Proposal.html
+data/games_clean.csv
+data/team_games.csv
+
+# Slide-building scripts (only run on the original computer)
+slides_src/
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+~$*

@@ -1,0 +1,15 @@
+game,date,model pick,model win %,model margin (home),Vegas spread (home),Vegas pick,agree
+KC @ LA,Thu Dec 03,LA,57,2.4,-1.5,KC,False
+DET @ ATL,Sun Dec 06,DET,67,-5.4,-4.5,DET,True
+JAX @ CHI,Sun Dec 06,JAX,59,-2.6,3.5,CHI,False
+CIN @ CLE,Sun Dec 06,CIN,66,-4.8,-8.5,CIN,True
+GB @ NO,Sun Dec 06,GB,58,-2.7,-6.5,GB,True
+SF @ NYG,Sun Dec 06,SF,66,-4.9,-5.5,SF,True
+LAC @ TB,Sun Dec 06,TB,72,7.3,6.5,TB,True
+WAS @ TEN,Sun Dec 06,WAS,61,-3.6,-5.5,WAS,True
+PHI @ ARI,Sun Dec 06,PHI,57,-2.0,-3.5,PHI,True
+MIA @ DEN,Sun Dec 06,DEN,77,9.3,15.5,DEN,True
+CAR @ MIN,Sun Dec 06,MIN,68,5.7,5.5,MIN,True
+BUF @ NE,Sun Dec 06,BUF,58,-2.3,-10.0,BUF,True
+HOU @ PIT,Sun Dec 06,HOU,52,-0.5,-3.0,HOU,True
+DAL @ SEA,Mon Dec 07,SEA,73,7.6,6.5,SEA,True
